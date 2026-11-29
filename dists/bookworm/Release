@@ -1,7 +1,7 @@
 Origin: foil-hat-guy.github.io/Debian-Extra
 Label: foil-hat-guy.github.io/Debian-Extra
 Codename: bookworm
-Date: Sat, 07 Nov 2026 00:06:01 UTC
+Date: Sun, 29 Nov 2026 01:13:51 UTC
 Architectures: amd64 arm64
 Components: contrib
 Description: Repository with some additional packages for Debian Bookworm.
@@ -9,20 +9,20 @@ MD5Sum:
  f30625f581bf603b168485f389814333 5503 contrib/binary-amd64/Packages
  bcf60ad5333bf474e47df52d9c9fa862 1496 contrib/binary-amd64/Packages.gz
  dde9fb55d6446e6c268a0a34b2621a63 211 contrib/binary-amd64/Release
- 33c6b8a1aa54132ad32e3744dc52d2d5 7295 contrib/binary-arm64/Packages
- 1360a3797d6a12c712b63c675047049c 2265 contrib/binary-arm64/Packages.gz
+ d7a03d32446fda228a8b58dd6ae01271 7295 contrib/binary-arm64/Packages
+ de5822b01149b9ddd3f85148ace45b82 2265 contrib/binary-arm64/Packages.gz
  6e500837c852f229e55e86df52c767f0 199 contrib/binary-arm64/Release
 SHA1:
  075299a38cd96ee12ee921eda47fdd8173fca4da 5503 contrib/binary-amd64/Packages
  f54e93ed9b87e7453bb8f4dfbfc28cf76fd96bb5 1496 contrib/binary-amd64/Packages.gz
  f4f2d5f6f487e6ed96cdfa9d0e038015bbc37861 211 contrib/binary-amd64/Release
- a94284484e4385ffc4460bc3a701ae6809eb74b3 7295 contrib/binary-arm64/Packages
- 782e9eb31e0be05dd9f4148f28eb22fbbb88fdc4 2265 contrib/binary-arm64/Packages.gz
+ 0fba278fc400cd7e1f2185c24bf0becdd462a7a2 7295 contrib/binary-arm64/Packages
+ 80ebdb6c749a32a183d72356c8574c858f5bc3e6 2265 contrib/binary-arm64/Packages.gz
  bc808286e5251f286e511db718514eb1f143f444 199 contrib/binary-arm64/Release
 SHA256:
  460538c9f8e2f3829531e6d57dbfedec830356e6341cfee2f8def935cd1f236d 5503 contrib/binary-amd64/Packages
  e8b8b6eede7f1f1a647da8fd9febb0487fcf98f244d2a4b50f66d9065b4433c3 1496 contrib/binary-amd64/Packages.gz
  13a765cf809f4a041a41028380771600b61438fcce862d157db3a485583af89b 211 contrib/binary-amd64/Release
- 978058258c6a88e8bdad391f8400fe00046d0cadeea0945c8361e65992db853c 7295 contrib/binary-arm64/Packages
- fb5fef6f70ace92e55e65862793632d88287ea211c1418cecf462740200cc149 2265 contrib/binary-arm64/Packages.gz
+ 675a7cae0edd95117623a6574c88a139afdb3a821084c95b66d7471688d9e9c5 7295 contrib/binary-arm64/Packages
+ 39fd74fefb0b75e322477c5006e94b93cb4e26a974cdf83d142e772f06736c07 2265 contrib/binary-arm64/Packages.gz
  3eafbc49f394efb2a0054c18eaef6e59db565f113e0bdcf58bf52a90af5d26b6 199 contrib/binary-arm64/Release
